@@ -1,0 +1,6 @@
+{
+  "lint": { "*": false },
+  "aliases": {
+    "vara": "~/.vara/.typedefs/0.4.0/api"
+  }
+}

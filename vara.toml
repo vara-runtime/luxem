@@ -1,0 +1,7 @@
+[project]
+bin = '.\src\main.luau'
+test = '.\tests'
+
+[permissions]
+ffi = false
+net = false

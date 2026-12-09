@@ -1,0 +1,15 @@
+[package]
+name = "vara/luxem"
+version = "0.1.0"
+description = "A library for making terminal user interfaces (TUI) for the vara runtime."
+authors = ["chocolate-bar2410"]
+repository = "https://github.com/vara-runtime/luxem"
+license = "MIT"
+
+[target]
+environment = "portable"
+main = "src/init.luau"
+
+[tools]
+larvae = "larvae-luau/larvae@0.11.0"
+vara = "ember:vara/vara@0.4.0"

@@ -7,6 +7,8 @@ const module = {}
 
 export type Terminal = types.Terminal
 
+module.event = require("@self/events")
+
 function module.run(callback: (terminal: types.Terminal) -> ())
 	local term = terminal_obj.new()
 

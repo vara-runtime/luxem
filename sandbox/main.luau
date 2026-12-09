@@ -13,10 +13,13 @@ luxem.run(function(term: luxem.Terminal)
 
         if keycode == luxem.event.KeyCode.ESC then break end
 
+        if keycode == nil then continue end
+        if keycode == 0 then continue end
+
 		if keycode ~= nil then
             terminal.Clear()
 			terminal.MoveCursor(1, 1)
-			io.Write(string.char(keycode))
+			io.Write(luxem.event.getKeyCodeName(keycode))
 
             if table.find(luxem.event.modifiers,luxem.event.KeyModifier.SHIFT) then
                 terminal.MoveCursor(1, 2)
@@ -26,6 +29,12 @@ luxem.run(function(term: luxem.Terminal)
 
             if table.find(luxem.event.modifiers,luxem.event.KeyModifier.CTRL) then
                 terminal.MoveCursor(1, 3)
+                io.Write("CTRL")
+                io.Flush()
+            end
+
+            if table.find(luxem.event.modifiers,luxem.event.KeyModifier.ALT) then
+                terminal.MoveCursor(1, 4)
                 io.Write("ALT")
                 io.Flush()
             end

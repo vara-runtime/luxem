@@ -1,5 +1,5 @@
 [project]
-bin = '.\src\main.luau'
+bin = '.\sandbox\main.luau'
 test = '.\tests'
 
 [permissions]

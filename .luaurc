@@ -1,6 +1,9 @@
 {
-  "lint": { "*": false },
+  "lint": {
+    "*": false
+  },
   "aliases": {
-    "vara": "~/.vara/.typedefs/0.4.0/api"
+    "vara": "~/.vara/.typedefs/0.4.0/api",
+    "luxem": "./luxem"
   }
 }
